@@ -1,4 +1,4 @@
-Copyright (c) 2026 mnheia
+Copyright (c) 2026 Mnheia
 
 # bind-tools
 Shell utilities for BIND DNS administration, blocklists, DNSSEC signing, TLSA/DANE records and SOA serial maintenance.
