@@ -5,6 +5,7 @@
 // included only in the recursive/internal view.
 
 acl "internal" {
+    localhost;
     192.0.2.0/24;
 };
 
@@ -23,7 +24,8 @@ view "internal-view" {
     include "/etc/bind/named.conf.default-zones";
     include "/etc/bind/named.conf.internal-zones";
 
-    // Generated DNS block zones for internal recursive clients.
+    // Generated Legacy or RPZ configuration for internal recursive clients.
+    // Do not include this file in the external authoritative view.
     include "/etc/bind/named.conf.blocked";
 };
 
